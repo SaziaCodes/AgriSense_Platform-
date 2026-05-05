@@ -1,0 +1,17 @@
+.DS_Store
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+
+# Backend
+arduino+backend/venv/
+arduino+backend/db.sqlite3
+arduino+backend/.env
+**/__pycache__/
+*.pyc
+
+# Local logs
+*.log
